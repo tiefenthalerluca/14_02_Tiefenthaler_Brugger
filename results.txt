@@ -1,0 +1,5 @@
+Computer Name: MacBook-Air-von-Luca.local
+Date of Test: 2026-06-18 11:57:28
+Bubble Sort Time: 3.606124 seconds
+Quick Sort Time: 0.009354 seconds
+
